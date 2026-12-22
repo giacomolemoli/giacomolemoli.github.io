@@ -3,41 +3,33 @@ title: "Teaching"
 description: "Courses and teaching materials"
 ---
 
-<h2>Franklin University Switzerland</h2>
-<h3>Undergraduate</h3>
-<ul>
-  <li>
-  POL 300: Comparative Politics <a href="https://giacomolemoli.github.io/fus-pol-300" class="btn btn-outline-primary btn-sm" target="_blank">Course website</a>
-  </li>
-  <li>
-    POL 377: International Political Economy
-    <a href="https://giacomolemoli.github.io/uploads/syllabus/pol-377-spring-2026-syllabus.pdf" class="btn btn-outline-primary btn-sm" target="_blank">Syllabus</a>
-    <a href="https://github.com/giacomolemoli/fus-pol-377" class="btn btn-outline-primary btn-sm" target="_blank">Course material</a>
-  </li>
-</ul>
+## CUNEF
 
-<h2>New York University</h2>
-<h3>Graduate</h3>
-<ul>
-  <li>
-    POL-GA 1251: Quantitative Political Analysis II
-    <a href="https://github.com/giacomolemoli/quant2-labs-spring-2023" class="btn btn-outline-primary btn-sm" target="_blank">Lab material</a>
-  </li>
-  <li>
-    POL-GA 1120: Quantitative Analysis I
-  </li>
-</ul>
+- G282/G419: Critical Thinking
 
-<h3>Undergraduate</h3>
-<ul>
-  <li>
-    POL-UA 300: Power &amp; Politics in America
-  </li>
-  <li>
-    POL-UA 850: Introduction to Research Methods for Politics
-  </li>
-  <li>
-    POL-UA 500: Introduction to Comparative Politics
-  </li>
-  <li>Data Teaching Assistant for the Politics Department</li>
-</ul>
+## Franklin University Switzerland
+
+### Undergraduate
+
+- POL 300: Comparative Politics [Course website](https://giacomolemoli.github.io/fus-pol-300){.link-btn target="_blank"} 
+
+- POL 377: International Political Economy [Syllabus](https://giacomolemoli.github.io/uploads/syllabus/pol-377-spring-2026-syllabus.pdf){.link-btn target="_blank"} [Course material](https://github.com/giacomolemoli/fus-pol-377){.link-btn}
+
+
+## New York University
+
+### Graduate
+- POL-GA 1251: Quantitative Political Analysis II [Lab material](https://github.com/giacomolemoli/quant2-labs-spring-2023){.link-btn}
+
+- POL-GA 1120: Quantitative Analysis I
+
+
+### Undergraduate
+- POL-UA 300: Power &amp; Politics in America
+
+- POL-UA 850: Introduction to Research Methods for Politics
+
+- POL-UA 500: Introduction to Comparative Politics
+
+
+- Data Teaching Assistant for the Politics Department

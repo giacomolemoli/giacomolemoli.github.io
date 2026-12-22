@@ -4,7 +4,7 @@ description: "SNSF-funded research project studying the effects of secession ref
 ---
 
 ::: {.back-nav}
-[<i class="fa-solid fa-arrow-left"></i> Back to Projects](../projects.qmd)
+[Back to Projects](../projects.qmd)
 :::
 
 ::: {.project-detail-meta}
@@ -23,8 +23,8 @@ Led by [Oliver Strijbis](https://oliverstrijbis.com/){target="_blank"} at Frankl
 
 ## Resources & Links
 
-<div class="project-actions">
-  <a href="https://data.snf.ch/grants/grant/10003605" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-file-contract"></i> SNSF Grant Details</a>
-  <a href="https://www.fus.edu/" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-building-columns"></i> Franklin Switzerland</a>
-  <a href="https://oliverstrijbis.com/" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-globe"></i> Oliver Strijbis's Website</a>
-</div>
+::: {.project-actions}
+[SNSF Grant Details](https://data.snf.ch/grants/grant/10003605){.link-btn .icon-grant}
+[Franklin Switzerland](https://www.fus.edu/){.link-btn .icon-institution}
+[Oliver Strijbis's Website](https://oliverstrijbis.com/){.link-btn .icon-web}
+:::

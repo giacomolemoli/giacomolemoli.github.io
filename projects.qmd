@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Projects"
 description: "Selected research projects"
 ---
@@ -15,8 +15,8 @@ DIVIDE investigates how secession referenda and mechanisms of direct democracy a
 :::
 
 ::: {.project-actions}
-<a href="projects/divide.qmd" class="btn btn-outline-primary btn-sm">Project page <i class="fa-solid fa-arrow-right"></i></a>
-<a href="https://data.snf.ch/grants/grant/10003605" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-file-contract"></i> SNSF Grant</a>
+[Project page](projects/divide.qmd){.link-btn .icon-arrow-right}
+[SNSF Grant](https://data.snf.ch/grants/grant/10003605){.link-btn .icon-grant}
 :::
 :::
 
@@ -32,8 +32,8 @@ Exploring how pre-war social and political networks shaped mobilization, insurge
 :::
 
 ::: {.project-actions}
-<a href="projects/civil-war-networks.qmd" class="btn btn-outline-primary btn-sm">Project page <i class="fa-solid fa-arrow-right"></i></a>
-<a href="https://giacomolemoli.github.io/uploads/slides/navarra-1936/20260615_SPEIN.html" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-display"></i> Slides (SPEIN 2026)</a>
+[Project page](projects/civil-war-networks.qmd){.link-btn .icon-arrow-right}
+[Slides (SPEIN 2026)](https://giacomolemoli.github.io/uploads/slides/navarra-1936/20260615_SPEIN.html){.link-btn .icon-slides target="_blank"}
 :::
 :::
 
@@ -49,6 +49,6 @@ Investigating attitudes towards clientelism, partisan bias, and the interaction 
 :::
 
 ::: {.project-actions}
-<a href="projects/kenya-clientelism.qmd" class="btn btn-outline-primary btn-sm">Project page <i class="fa-solid fa-arrow-right"></i></a>
+[Project page](projects/kenya-clientelism.qmd){.link-btn .icon-arrow-right}
 :::
 :::

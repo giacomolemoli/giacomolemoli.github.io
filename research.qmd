@@ -19,9 +19,9 @@ This paper studies the relationship between ethnic media, which produce content 
 </details>
 :::
 
-<a href="https://journals.sagepub.com/doi/10.1177/00104140241252076" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Journal version</a>
-<a href="https://osf.io/8rbz2/" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-file-lines"></i> PDF</a>
-<a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/PWOAK4" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-database"></i> Replication materials</a>
+[Journal version](https://journals.sagepub.com/doi/10.1177/00104140241252076){.link-btn .icon-journal}
+[PDF](https://osf.io/8rbz2/){.link-btn .icon-pdf}
+[Replication materials](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/PWOAK4){.link-btn .icon-data}
 :::
 
 ---
@@ -40,11 +40,11 @@ We study the role of perceived threats from other cultures induced by terrorist 
 </details>
 :::
 
-<a href="https://onlinelibrary.wiley.com/doi/10.1111/ajps.12764" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Journal version</a>
-<a href="https://giacomolemoli.github.io/uploads/giavazzi-et-al/manuscript.pdf" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-file-lines"></i> PDF</a>
-<a href="https://giacomolemoli.github.io/uploads/giavazzi-et-al/appendix.pdf" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-paperclip"></i> Online Appendix</a>
-<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3550973" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-clock-rotate-left"></i> Older working paper version</a>
-<a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/VA00ZI" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-database"></i> Replication materials</a>
+[Journal version](https://onlinelibrary.wiley.com/doi/10.1111/ajps.12764){.link-btn .icon-journal}
+[PDF](https://giacomolemoli.github.io/uploads/giavazzi-et-al/manuscript.pdf){.link-btn .icon-pdf target="_blank"}
+[Online Appendix](https://giacomolemoli.github.io/uploads/giavazzi-et-al/appendix.pdf){.link-btn .icon-appendix target="_blank"}
+[Older working paper version](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3550973){.link-btn .icon-archive}
+[Replication materials](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/VA00ZI){.link-btn .icon-data}
 :::
 
 ---
@@ -56,7 +56,7 @@ We study the role of perceived threats from other cultures induced by terrorist 
 
 Jeremy Horowitz, Giacomo Lemoli, and Kristin Michelitch (2026)
 
-<a href="https://osf.io/preprints/socarxiv/q2ce8" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-file-lines"></i> PDF</a>
+[PDF](https://osf.io/preprints/socarxiv/q2ce8){.link-btn .icon-pdf}
 :::
 
 ---
@@ -66,7 +66,7 @@ Jeremy Horowitz, Giacomo Lemoli, and Kristin Michelitch (2026)
 
 Giacomo Lemoli (2025)
 
-<a href="https://osf.io/preprints/socarxiv/3fbzh" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-file-lines"></i> PDF</a>
+[PDF](https://osf.io/preprints/socarxiv/3fbzh){.link-btn .icon-pdf}
 :::
 
 ---
@@ -76,9 +76,9 @@ Giacomo Lemoli (2025)
 
 Giacomo Lemoli and Gloria Gennaro (2025)
 
-<a href="https://osf.io/preprints/osf/983es" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-file-lines"></i> PDF</a>
-<a href="https://osf.io/x2gkd" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-clipboard-check"></i> Pre-analysis plan</a>
-<a href="https://www.wider.unu.edu/publication/war-violence-nationalism-and-party-support" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-clock-rotate-left"></i> Outdated version</a>
+[PDF](https://osf.io/preprints/osf/983es){.link-btn .icon-pdf}
+[Pre-analysis plan](https://osf.io/x2gkd){.link-btn .icon-pap}
+[Outdated version](https://www.wider.unu.edu/publication/war-violence-nationalism-and-party-support){.link-btn .icon-archive}
 :::
 
 ---
@@ -88,8 +88,8 @@ Giacomo Lemoli and Gloria Gennaro (2025)
 
 Jeremy Horowitz, Giacomo Lemoli, and Kristin Michelitch (2025)
 
-<a href="https://osf.io/preprints/socarxiv/avtqh" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-file-lines"></i> PDF</a>
-<a href="https://osf.io/sn4jf" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-clipboard-check"></i> Pre-analysis plan</a>
+[PDF](https://osf.io/preprints/socarxiv/avtqh){.link-btn .icon-pdf}
+[Pre-analysis plan](https://osf.io/sn4jf){.link-btn .icon-pap}
 :::
 
 ---

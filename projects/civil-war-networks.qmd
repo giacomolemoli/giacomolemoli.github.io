@@ -4,7 +4,7 @@ description: "Exploring the effects of pre-war networks on war participation, vi
 ---
 
 ::: {.back-nav}
-[<i class="fa-solid fa-arrow-left"></i> Back to Projects](../projects.qmd)
+[Back to Projects](../projects.qmd)
 :::
 
 ::: {.project-detail-meta}
@@ -42,9 +42,9 @@ The image below illustrates the reconstructed pre-war social and kinship network
 
 ## Presentations & Materials
 
-<div class="project-actions">
-  <a href="https://giacomolemoli.github.io/uploads/slides/navarra-1936/20260615_SPEIN.html" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fa-solid fa-display"></i> Work-in-Progress Slides (SPEIN Conference 2026)</a>
-</div>
+::: {.project-actions}
+[Work-in-Progress Slides (SPEIN Conference 2026)](https://giacomolemoli.github.io/uploads/slides/navarra-1936/20260615_SPEIN.html){.link-btn .icon-slides target="_blank"}
+:::
 
 ## Related Work
 
